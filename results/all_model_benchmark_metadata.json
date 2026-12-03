@@ -1,0 +1,10 @@
+{
+  "validation_indices_sha256": "759e37b92791a02a57de5fb9fa7e88fe442b41294405ffb9d21af5be6a732b7a",
+  "samples": 1000,
+  "seed_of_original_split": 42,
+  "batch_size": 128,
+  "threads": 4,
+  "repeats": 3,
+  "single_repeats": 20,
+  "test_evaluated": false
+}

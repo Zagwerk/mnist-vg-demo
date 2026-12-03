@@ -1,0 +1,315 @@
+{
+  "model": "random_forest",
+  "model_type": "RandomForestClassifier",
+  "hyperparameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 24,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 160,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "training_timestamp_utc": "2026-11-22T16:26:34.441859+00:00",
+  "seed": 42,
+  "training_samples": 50000,
+  "training_seconds": 3.5649265570000352,
+  "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+  "training_class_counts": [
+    4936,
+    5618,
+    4965,
+    5109,
+    4868,
+    4518,
+    4932,
+    5221,
+    4876,
+    4957
+  ],
+  "validation_class_counts": [
+    987,
+    1124,
+    993,
+    1022,
+    974,
+    903,
+    986,
+    1044,
+    975,
+    992
+  ],
+  "model_path": "/home/dh/dev/mnist-vg/models/classical/random_forest.joblib",
+  "artifact_size_bytes": 31561642,
+  "process_peak_rss_mib": 1641.48046875,
+  "preprocessing": {
+    "input": "integer raw MNIST pixels, (N,28,28) or single (28,28), range 0–255",
+    "output": "C-order flattened (N,784), float32, divided by 255",
+    "learned_scaler": null
+  },
+  "split": {
+    "source": "torchvision.datasets.MNIST (official MNIST)",
+    "official_train_samples": 60000,
+    "training_pool_samples": 50000,
+    "validation_samples": 10000,
+    "official_test_samples": 10000,
+    "test_evaluated": false,
+    "stratified": true,
+    "seed": 42,
+    "selected_training_samples": 50000,
+    "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+    "validation_indices_sha256": "f0db375ee05699147a353959b7f03045cc5b781f92bfecf7f13aca0daffe07b8",
+    "official_training_images_sha256": "14ed7f452426cfb722e858116eeee39a595497f76b052ce53ef5092af9d6dd99",
+    "official_training_labels_sha256": "0bf0f72e0f3cbc253993ba0a8270bfebaae403a75ccec6510e175a65a657da38"
+  },
+  "sklearn_version": "1.9.1",
+  "serialization_verified": true,
+  "fast": false,
+  "warnings": [],
+  "accuracy": 0.9661,
+  "precision_macro": 0.9659583631455806,
+  "recall_macro": 0.966003253639137,
+  "f1_macro": 0.9659503135537829,
+  "prediction_seconds": 0.3889682819999507,
+  "prediction_seconds_per_image": 3.889682819999507e-05,
+  "validation_samples": 10000,
+  "averaging": "macro",
+  "zero_division": 0,
+  "evaluation_partition": "validation",
+  "classification_report": {
+    "0": {
+      "precision": 0.9789579158316634,
+      "recall": 0.9898682877406282,
+      "f1-score": 0.9843828715365239,
+      "support": 987.0
+    },
+    "1": {
+      "precision": 0.976929902395741,
+      "recall": 0.9795373665480427,
+      "f1-score": 0.9782318969346957,
+      "support": 1124.0
+    },
+    "2": {
+      "precision": 0.9546351084812623,
+      "recall": 0.9748237663645518,
+      "f1-score": 0.9646238166417539,
+      "support": 993.0
+    },
+    "3": {
+      "precision": 0.9602780536246276,
+      "recall": 0.9461839530332681,
+      "f1-score": 0.9531789058649581,
+      "support": 1022.0
+    },
+    "4": {
+      "precision": 0.9671457905544147,
+      "recall": 0.9671457905544147,
+      "f1-score": 0.9671457905544147,
+      "support": 974.0
+    },
+    "5": {
+      "precision": 0.9667036625971143,
+      "recall": 0.964562569213732,
+      "f1-score": 0.9656319290465631,
+      "support": 903.0
+    },
+    "6": {
+      "precision": 0.9826175869120655,
+      "recall": 0.9746450304259635,
+      "f1-score": 0.9786150712830958,
+      "support": 986.0
+    },
+    "7": {
+      "precision": 0.9775609756097561,
+      "recall": 0.9597701149425287,
+      "f1-score": 0.9685838569357177,
+      "support": 1044.0
+    },
+    "8": {
+      "precision": 0.9491353001017294,
+      "recall": 0.9569230769230769,
+      "f1-score": 0.9530132788559755,
+      "support": 975.0
+    },
+    "9": {
+      "precision": 0.945619335347432,
+      "recall": 0.9465725806451613,
+      "f1-score": 0.9460957178841309,
+      "support": 992.0
+    },
+    "accuracy": 0.9661,
+    "macro avg": {
+      "precision": 0.9659583631455806,
+      "recall": 0.966003253639137,
+      "f1-score": 0.9659503135537829,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.9661486811565843,
+      "recall": 0.9661,
+      "f1-score": 0.9660935375961098,
+      "support": 10000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      977,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      1101,
+      11,
+      5,
+      1,
+      0,
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      968,
+      2,
+      6,
+      1,
+      2,
+      4,
+      5,
+      0
+    ],
+    [
+      1,
+      2,
+      12,
+      967,
+      0,
+      9,
+      2,
+      6,
+      16,
+      7
+    ],
+    [
+      3,
+      2,
+      3,
+      0,
+      942,
+      0,
+      3,
+      3,
+      2,
+      16
+    ],
+    [
+      1,
+      1,
+      0,
+      11,
+      2,
+      871,
+      6,
+      0,
+      6,
+      5
+    ],
+    [
+      8,
+      2,
+      1,
+      0,
+      3,
+      9,
+      961,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      4,
+      11,
+      3,
+      7,
+      0,
+      0,
+      1002,
+      2,
+      15
+    ],
+    [
+      2,
+      9,
+      6,
+      6,
+      3,
+      5,
+      2,
+      0,
+      933,
+      9
+    ],
+    [
+      3,
+      3,
+      1,
+      13,
+      9,
+      6,
+      0,
+      9,
+      9,
+      939
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": 4,
+      "predicted": 9,
+      "count": 16
+    },
+    {
+      "true": 3,
+      "predicted": 8,
+      "count": 16
+    },
+    {
+      "true": 7,
+      "predicted": 9,
+      "count": 15
+    },
+    {
+      "true": 9,
+      "predicted": 3,
+      "count": 13
+    },
+    {
+      "true": 3,
+      "predicted": 2,
+      "count": 12
+    }
+  ]
+}

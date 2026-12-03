@@ -1,0 +1,65 @@
+[
+  {
+    "model": "logistic_regression",
+    "input": "dark_on_light_png",
+    "predicted_digit": 7,
+    "seconds": 0.00015693099976488156,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "logistic_regression",
+    "input": "bright_on_dark_png",
+    "predicted_digit": 7,
+    "seconds": 0.00012124400018365122,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "logistic_regression",
+    "input": "dark_on_light_jpeg",
+    "predicted_digit": 7,
+    "seconds": 0.00011447799988673069,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "random_forest",
+    "input": "dark_on_light_png",
+    "predicted_digit": 7,
+    "seconds": 0.02523313199981203,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "random_forest",
+    "input": "bright_on_dark_png",
+    "predicted_digit": 7,
+    "seconds": 0.022901702000126534,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "random_forest",
+    "input": "dark_on_light_jpeg",
+    "predicted_digit": 7,
+    "seconds": 0.023081180000190216,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "svm_rbf",
+    "input": "dark_on_light_png",
+    "predicted_digit": 7,
+    "seconds": 0.0046399080001719994,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "svm_rbf",
+    "input": "bright_on_dark_png",
+    "predicted_digit": 7,
+    "seconds": 0.004486415999963356,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  },
+  {
+    "model": "svm_rbf",
+    "input": "dark_on_light_jpeg",
+    "predicted_digit": 7,
+    "seconds": 0.004856159000155458,
+    "description": "Synthetic line drawing, not a real-upload accuracy benchmark"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "configuration_sha256": "b6ff2c9dd5b1d3cc41e992f522713cfc48f61584b98ea71b49b6c45d848181f4",
+  "started_utc": "2026-11-22T21:29:59.050637+00:00",
+  "status": "complete",
+  "model_passes": {
+    "logistic_regression": {
+      "state": "cached",
+      "started_utc": "2026-11-22T21:30:00.954917+00:00",
+      "prediction_seconds": 0.015104206002433784,
+      "sha256": "8456b1abbc1ce2075411c548cae425bfeaad8551b7abb52749f3108541400f59"
+    },
+    "random_forest": {
+      "state": "cached",
+      "started_utc": "2026-11-22T21:30:00.973833+00:00",
+      "prediction_seconds": 2.6186818280002626,
+      "sha256": "da3182d924ff256fdbc4a5909a4caabb2cfa2fc68d07829165078ef0a8462a7b"
+    },
+    "svm_rbf": {
+      "state": "cached",
+      "started_utc": "2026-11-22T21:30:03.595056+00:00",
+      "prediction_seconds": 42.848142568000185,
+      "sha256": "1e411c3b7a02cd61a0bd2392a54a53cc0dcaf4fb62fe857158eb77d5e7ea9328"
+    },
+    "cnn": {
+      "state": "cached",
+      "started_utc": "2026-11-22T21:30:42.451948+00:00",
+      "prediction_seconds": 0.715143690998957,
+      "sha256": "fa9797bb43fc0b553e3573610b7eef26cb9ab7097c9a878dd278015398f86044"
+    }
+  },
+  "selected_model": "cnn",
+  "inference_hardware": "CPU",
+  "cpu_model": "Intel(R) Core(TM) i9-14900K",
+  "batch_size": 128,
+  "threads": 4,
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "Pillow": "13.0.0"
+  },
+  "test_inputs_sha256": "478996f26cd967d82c3502feadb3074d5860cf0ab406d2a08041b5344aa8b894",
+  "test_samples": 10000,
+  "test_images_sha256": "f80eae605d03725f4066e93cdbe63983a700cd35e0b748189ca04fecd1b7f4bc",
+  "test_labels_sha256": "fbb3929c4fbbeb311d321d20c69dfd2936582fdff8c5553649a20f3041415570",
+  "finished_utc": "2026-11-22T21:30:43.188627+00:00",
+  "prediction_table_sha256": "48d6a867daf9a5ec7d3f1ceaaec3be0b8f027c35c4e4e8e0df78c1660ef4a5f9"
+}

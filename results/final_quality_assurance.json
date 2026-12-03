@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-11-22T21:42:17.154699+00:00",
+  "pytest": {
+    "passed": 76,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 8.1
+  },
+  "ruff_check": "passed",
+  "ruff_format_check": "22 files already formatted",
+  "pip_check": "No broken requirements found",
+  "dependency_pins_match_installed": true,
+  "syntax": "all source/app/test modules compile",
+  "notebook": {
+    "code_cells_executed": 9,
+    "errors": 0,
+    "kernel": "existing Python 3.12.3 .venv"
+  },
+  "streamlit": {
+    "apptest": "passed including all four models, no GPU, caching, upload, optional report/figure errors",
+    "server_health": "HTTP 200 ok; temporary server stopped",
+    "manual_browser_file_picker": "not verified"
+  },
+  "source_isolation": {
+    "workspace_type": "temporary copy of source/tests/results; no models, data cache or virtual environment copied",
+    "interpreter": "shared existing .venv; not a clean dependency installation",
+    "exit_code": 0,
+    "pytest_stdout": "..........................................ssss.ssssss................... [ 94%]\n....                                                                     [100%]\n66 passed, 10 skipped in 3.95s\n",
+    "limitations": [
+      "Package installation into a fresh environment not executed; expensive retraining not repeated."
+    ]
+  },
+  "frozen_protocol_intact": true,
+  "one_cached_test_pass_per_model": true,
+  "selected_model_unchanged": "cnn",
+  "previous_artifacts_and_results_preserved": 98,
+  "real_external_handwriting": "No samples supplied; only explicitly synthetic robustness tests",
+  "full_fresh_dependency_installation": "not executed",
+  "original_course_document": "not present; user must compare requirements",
+  "github_visibility": "PRIVATE, verified read-only",
+  "publishing_actions_performed": false
+}

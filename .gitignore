@@ -1,0 +1,62 @@
+# Python-miljö och cachefiler
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Nedladdade dataset och genererade modellfiler (behåll katalogmarkörer)
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+/models/**
+!/models/**/
+!/models/**/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Utvalda tränade huvudmodeller och metadata som medföljer appen
+!/models/classical/logistic_regression.joblib
+!/models/classical/logistic_regression.metadata.json
+!/models/classical/random_forest.joblib
+!/models/classical/random_forest.metadata.json
+!/models/classical/svm_rbf.joblib
+!/models/classical/svm_rbf.metadata.json
+!/models/cnn/best_cnn.pt
+!/models/cnn/cnn_metadata.json
+
+# Tillfälliga filer och lokala loggar
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.log
+/tmp/
+
+# Lokal konfiguration för editor, assistent, operativsystem och miljö
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.python-version
+
+# Hemligheter och inloggningsuppgifter
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.streamlit/secrets.toml
+credentials.json
+secrets.json
+*.pem
+*.key

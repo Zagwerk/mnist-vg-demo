@@ -1,0 +1,313 @@
+{
+  "model": "logistic_regression",
+  "model_type": "LogisticRegression",
+  "hyperparameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "training_timestamp_utc": "2026-11-22T16:26:32.709376+00:00",
+  "seed": 42,
+  "training_samples": 50000,
+  "training_seconds": 1.3593760020003174,
+  "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+  "training_class_counts": [
+    4936,
+    5618,
+    4965,
+    5109,
+    4868,
+    4518,
+    4932,
+    5221,
+    4876,
+    4957
+  ],
+  "validation_class_counts": [
+    987,
+    1124,
+    993,
+    1022,
+    974,
+    903,
+    986,
+    1044,
+    975,
+    992
+  ],
+  "model_path": "/home/dh/dev/mnist-vg/models/classical/logistic_regression.joblib",
+  "artifact_size_bytes": 27971,
+  "process_peak_rss_mib": 1114.19140625,
+  "preprocessing": {
+    "input": "integer raw MNIST pixels, (N,28,28) or single (28,28), range 0–255",
+    "output": "C-order flattened (N,784), float32, divided by 255",
+    "learned_scaler": null
+  },
+  "split": {
+    "source": "torchvision.datasets.MNIST (official MNIST)",
+    "official_train_samples": 60000,
+    "training_pool_samples": 50000,
+    "validation_samples": 10000,
+    "official_test_samples": 10000,
+    "test_evaluated": false,
+    "stratified": true,
+    "seed": 42,
+    "selected_training_samples": 50000,
+    "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+    "validation_indices_sha256": "f0db375ee05699147a353959b7f03045cc5b781f92bfecf7f13aca0daffe07b8",
+    "official_training_images_sha256": "14ed7f452426cfb722e858116eeee39a595497f76b052ce53ef5092af9d6dd99",
+    "official_training_labels_sha256": "0bf0f72e0f3cbc253993ba0a8270bfebaae403a75ccec6510e175a65a657da38"
+  },
+  "sklearn_version": "1.9.1",
+  "serialization_verified": true,
+  "fast": false,
+  "warnings": [],
+  "accuracy": 0.9213,
+  "precision_macro": 0.9205649120880939,
+  "recall_macro": 0.9204171721573191,
+  "f1_macro": 0.9204047271214973,
+  "prediction_seconds": 0.006802971000070102,
+  "prediction_seconds_per_image": 6.802971000070102e-07,
+  "validation_samples": 10000,
+  "averaging": "macro",
+  "zero_division": 0,
+  "evaluation_partition": "validation",
+  "classification_report": {
+    "0": {
+      "precision": 0.9560878243512974,
+      "recall": 0.9706180344478217,
+      "f1-score": 0.963298139768728,
+      "support": 987.0
+    },
+    "1": {
+      "precision": 0.947002606429192,
+      "recall": 0.9697508896797153,
+      "f1-score": 0.9582417582417583,
+      "support": 1124.0
+    },
+    "2": {
+      "precision": 0.9167533818938606,
+      "recall": 0.8872104733131924,
+      "f1-score": 0.901740020470829,
+      "support": 993.0
+    },
+    "3": {
+      "precision": 0.904572564612326,
+      "recall": 0.8904109589041096,
+      "f1-score": 0.8974358974358975,
+      "support": 1022.0
+    },
+    "4": {
+      "precision": 0.9358178053830227,
+      "recall": 0.9281314168377823,
+      "f1-score": 0.931958762886598,
+      "support": 974.0
+    },
+    "5": {
+      "precision": 0.8859357696566998,
+      "recall": 0.8859357696566998,
+      "f1-score": 0.8859357696566998,
+      "support": 903.0
+    },
+    "6": {
+      "precision": 0.9465186680121089,
+      "recall": 0.9513184584178499,
+      "f1-score": 0.9489124936772888,
+      "support": 986.0
+    },
+    "7": {
+      "precision": 0.9441176470588235,
+      "recall": 0.9224137931034483,
+      "f1-score": 0.9331395348837209,
+      "support": 1044.0
+    },
+    "8": {
+      "precision": 0.8811475409836066,
+      "recall": 0.882051282051282,
+      "f1-score": 0.8815991799077396,
+      "support": 975.0
+    },
+    "9": {
+      "precision": 0.8876953125,
+      "recall": 0.9163306451612904,
+      "f1-score": 0.9017857142857143,
+      "support": 992.0
+    },
+    "accuracy": 0.9213,
+    "macro avg": {
+      "precision": 0.9205649120880939,
+      "recall": 0.9204171721573191,
+      "f1-score": 0.9204047271214973,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.9213024256606974,
+      "recall": 0.9213,
+      "f1-score": 0.9212130184939924,
+      "support": 10000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      958,
+      0,
+      2,
+      0,
+      2,
+      9,
+      8,
+      1,
+      5,
+      2
+    ],
+    [
+      0,
+      1090,
+      9,
+      4,
+      1,
+      3,
+      0,
+      1,
+      13,
+      3
+    ],
+    [
+      4,
+      15,
+      881,
+      23,
+      8,
+      6,
+      16,
+      8,
+      29,
+      3
+    ],
+    [
+      4,
+      3,
+      23,
+      910,
+      0,
+      35,
+      3,
+      9,
+      26,
+      9
+    ],
+    [
+      2,
+      4,
+      6,
+      1,
+      904,
+      0,
+      10,
+      4,
+      6,
+      37
+    ],
+    [
+      10,
+      4,
+      10,
+      27,
+      11,
+      800,
+      7,
+      3,
+      19,
+      12
+    ],
+    [
+      7,
+      2,
+      5,
+      0,
+      10,
+      18,
+      938,
+      0,
+      5,
+      1
+    ],
+    [
+      2,
+      6,
+      15,
+      4,
+      10,
+      2,
+      1,
+      963,
+      3,
+      38
+    ],
+    [
+      11,
+      19,
+      10,
+      28,
+      3,
+      26,
+      7,
+      1,
+      860,
+      10
+    ],
+    [
+      4,
+      8,
+      0,
+      9,
+      17,
+      4,
+      1,
+      30,
+      10,
+      909
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": 7,
+      "predicted": 9,
+      "count": 38
+    },
+    {
+      "true": 4,
+      "predicted": 9,
+      "count": 37
+    },
+    {
+      "true": 3,
+      "predicted": 5,
+      "count": 35
+    },
+    {
+      "true": 9,
+      "predicted": 7,
+      "count": 30
+    },
+    {
+      "true": 2,
+      "predicted": 8,
+      "count": 29
+    }
+  ],
+  "iterations": [
+    52
+  ]
+}

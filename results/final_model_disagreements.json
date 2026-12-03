@@ -1,0 +1,23 @@
+[
+  {
+    "classical_model": "logistic_regression",
+    "different_predictions": 763,
+    "cnn_correct_classical_wrong": 721,
+    "classical_correct_cnn_wrong": 19,
+    "both_wrong": 71
+  },
+  {
+    "classical_model": "random_forest",
+    "different_predictions": 280,
+    "cnn_correct_classical_wrong": 239,
+    "classical_correct_cnn_wrong": 25,
+    "both_wrong": 65
+  },
+  {
+    "classical_model": "svm_rbf",
+    "different_predictions": 161,
+    "cnn_correct_classical_wrong": 115,
+    "classical_correct_cnn_wrong": 34,
+    "both_wrong": 56
+  }
+]

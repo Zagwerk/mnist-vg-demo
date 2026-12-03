@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-11-22T21:42:17.728352+00:00",
+  "branch": "main",
+  "remote": "git@github.com:EkoGeek/mnist-vg.git",
+  "head": "8a239147e8ad4736577ed177d452a6f0fa98595a",
+  "history_commits_scanned": 4,
+  "tracked_file_count": 100,
+  "untracked_candidate_count": 35,
+  "secret_pattern_findings": [],
+  "history_secret_pattern_categories": [],
+  "unwanted_tracked_environment_data_models": [],
+  "candidate_files_over_10_mib": [],
+  "historical_local_paths": [
+    "notebooks/01_mnist_exploration.ipynb",
+    "results/all_model_comparison.json",
+    "results/classical_experiment_metadata.json",
+    "results/classical_model_comparison.json",
+    "results/cnn_validation.json",
+    "results/logistic_regression_validation.json",
+    "results/milestone3/validation_comparison.json",
+    "results/random_forest_validation.json",
+    "results/smoke/classical_experiment_metadata.json",
+    "results/smoke/classical_model_comparison.json",
+    "results/smoke/logistic_regression_validation.json",
+    "results/smoke/random_forest_validation.json",
+    "results/smoke/svm_rbf_validation.json",
+    "results/svm_rbf_validation.json"
+  ],
+  "limitations": [
+    "Pattern-based scan is not a complete secret audit.",
+    "Historical provenance metadata contains local user/workspace paths; review before public publication."
+  ],
+  "github_visibility": {
+    "visibility": "PRIVATE",
+    "isPrivate": true,
+    "verified_with": "gh repo view EkoGeek/mnist-vg --json visibility,isPrivate,url"
+  },
+  "actions_not_performed": [
+    "commit",
+    "push",
+    "tag",
+    "release",
+    "visibility change"
+  ]
+}

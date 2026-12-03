@@ -1,0 +1,909 @@
+{
+  "model": "cnn",
+  "model_type": "MNISTCNN",
+  "architecture_id": "mnist_cnn_v1",
+  "architecture_configuration": {
+    "dropout": 0.3
+  },
+  "architecture_description": "MNISTCNN(\n  (features): Sequential(\n    (0): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (1): ReLU()\n    (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n    (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (4): ReLU()\n    (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  )\n  (classifier): Sequential(\n    (0): Flatten(start_dim=1, end_dim=-1)\n    (1): Linear(in_features=3136, out_features=128, bias=True)\n    (2): ReLU()\n    (3): Dropout(p=0.3, inplace=False)\n    (4): Linear(in_features=128, out_features=10, bias=True)\n  )\n)",
+  "trainable_parameters": 421642,
+  "input_tensor_shape": [
+    null,
+    1,
+    28,
+    28
+  ],
+  "output_tensor_shape": [
+    null,
+    10
+  ],
+  "preprocessing": {
+    "normalization": "divide_by_255",
+    "dtype": "float32",
+    "shape": [
+      1,
+      28,
+      28
+    ],
+    "input": "uint8_0_255"
+  },
+  "seed": 42,
+  "training_samples": 50000,
+  "validation_samples": 10000,
+  "training_class_counts": [
+    4936,
+    5618,
+    4965,
+    5109,
+    4868,
+    4518,
+    4932,
+    5221,
+    4876,
+    4957
+  ],
+  "validation_class_counts": [
+    987,
+    1124,
+    993,
+    1022,
+    974,
+    903,
+    986,
+    1044,
+    975,
+    992
+  ],
+  "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+  "split": {
+    "source": "torchvision.datasets.MNIST (official MNIST)",
+    "official_train_samples": 60000,
+    "training_pool_samples": 50000,
+    "validation_samples": 10000,
+    "official_test_samples": 10000,
+    "test_evaluated": false,
+    "stratified": true,
+    "seed": 42,
+    "selected_training_samples": 50000,
+    "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+    "validation_indices_sha256": "f0db375ee05699147a353959b7f03045cc5b781f92bfecf7f13aca0daffe07b8",
+    "official_training_images_sha256": "14ed7f452426cfb722e858116eeee39a595497f76b052ce53ef5092af9d6dd99",
+    "official_training_labels_sha256": "0bf0f72e0f3cbc253993ba0a8270bfebaae403a75ccec6510e175a65a657da38"
+  },
+  "fast": false,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_memory_bytes": 25756696576,
+  "torch_version": "2.11.0+cu128",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_model": "Intel(R) Core(TM) i9-14900K",
+    "logical_cpu_count": 16,
+    "total_memory_bytes": 50514259968,
+    "versions": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "joblib": "1.6.0"
+    }
+  },
+  "command": [
+    "/home/dh/dev/mnist-vg/.venv/bin/python",
+    "-m",
+    "mnist_vg.train_cnn",
+    "--device",
+    "cuda",
+    "--epochs",
+    "12",
+    "--batch-size",
+    "128",
+    "--learning-rate",
+    "0.001",
+    "--patience",
+    "3",
+    "--seed",
+    "42"
+  ],
+  "cuda_runtime": "12.8",
+  "training_timestamp_utc": "2026-11-22T20:51:45.529432+00:00",
+  "hyperparameters": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "max_epochs": 12,
+    "patience": 3,
+    "dropout": 0.3,
+    "loss": "CrossEntropyLoss (raw logits)"
+  },
+  "checkpoint_selection": "strict minimum validation loss; comparison uses checkpoint macro F1",
+  "determinism": {
+    "algorithms": true,
+    "cudnn_benchmark": false,
+    "cublas_workspace_config": ":4096:8",
+    "num_workers": 0,
+    "torch_cpu_threads": 4,
+    "note": "Reproducibility is scoped to the same software/hardware; no bitwise cross-platform guarantee."
+  },
+  "status": "complete",
+  "test_evaluated": false,
+  "epochs_completed": 12,
+  "best_epoch": 9,
+  "best_validation_loss": 0.03677964210510254,
+  "training_seconds": 12.695993676999933,
+  "checkpoint_sha256": "7ed5996c6241dc61ff0ccd7bca532f791c27c25f277e51a1db2b7231a025b0ea",
+  "artifact_size_bytes": 1690011,
+  "accuracy": 0.9897,
+  "precision_macro": 0.9897549956543366,
+  "recall_macro": 0.9895491289766734,
+  "f1_macro": 0.9896362610135734,
+  "prediction_seconds": 0.027628407002339372,
+  "prediction_seconds_per_image": 2.7628407002339372e-06,
+  "averaging": "macro",
+  "zero_division": 0,
+  "evaluation_partition": "validation",
+  "classification_report": {
+    "0": {
+      "precision": 0.9919273461150353,
+      "recall": 0.9959473150962512,
+      "f1-score": 0.993933265925177,
+      "support": 987.0
+    },
+    "1": {
+      "precision": 0.9902654867256637,
+      "recall": 0.9955516014234875,
+      "f1-score": 0.9929015084294588,
+      "support": 1124.0
+    },
+    "2": {
+      "precision": 0.9919110212335692,
+      "recall": 0.9879154078549849,
+      "f1-score": 0.9899091826437941,
+      "support": 993.0
+    },
+    "3": {
+      "precision": 0.9950835791543756,
+      "recall": 0.9902152641878669,
+      "f1-score": 0.9926434526728789,
+      "support": 1022.0
+    },
+    "4": {
+      "precision": 0.9877675840978594,
+      "recall": 0.9948665297741273,
+      "f1-score": 0.991304347826087,
+      "support": 974.0
+    },
+    "5": {
+      "precision": 0.9966254218222722,
+      "recall": 0.9811738648947951,
+      "f1-score": 0.9888392857142857,
+      "support": 903.0
+    },
+    "6": {
+      "precision": 0.9959266802443992,
+      "recall": 0.9918864097363083,
+      "f1-score": 0.9939024390243902,
+      "support": 986.0
+    },
+    "7": {
+      "precision": 0.988527724665392,
+      "recall": 0.9904214559386973,
+      "f1-score": 0.9894736842105263,
+      "support": 1044.0
+    },
+    "8": {
+      "precision": 0.9726996966632963,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9796334012219959,
+      "support": 975.0
+    },
+    "9": {
+      "precision": 0.986815415821501,
+      "recall": 0.9808467741935484,
+      "f1-score": 0.9838220424671386,
+      "support": 992.0
+    },
+    "accuracy": 0.9897,
+    "macro avg": {
+      "precision": 0.9897549956543366,
+      "recall": 0.9895491289766734,
+      "f1-score": 0.9896362610135734,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.9897381890506008,
+      "recall": 0.9897,
+      "f1-score": 0.9897039529235124,
+      "support": 10000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      983,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1119,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      981,
+      2,
+      1,
+      0,
+      0,
+      3,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1012,
+      0,
+      0,
+      0,
+      4,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      969,
+      0,
+      0,
+      1,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      886,
+      3,
+      0,
+      7,
+      5
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      1,
+      0,
+      978,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      3,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1034,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      0,
+      962,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      5,
+      1,
+      0,
+      3,
+      8,
+      973
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": 9,
+      "predicted": 8,
+      "count": 8
+    },
+    {
+      "true": 5,
+      "predicted": 8,
+      "count": 7
+    },
+    {
+      "true": 9,
+      "predicted": 4,
+      "count": 5
+    },
+    {
+      "true": 5,
+      "predicted": 9,
+      "count": 5
+    },
+    {
+      "true": 3,
+      "predicted": 7,
+      "count": 4
+    }
+  ],
+  "error_analysis": {
+    "total_errors": 103,
+    "error_indices": [
+      97,
+      166,
+      195,
+      220,
+      325,
+      343,
+      377,
+      442,
+      446,
+      455,
+      537,
+      563,
+      720,
+      780,
+      891,
+      1045,
+      1148,
+      1198,
+      1205,
+      1283,
+      1387,
+      1568,
+      1601,
+      1725,
+      1766,
+      1896,
+      1914,
+      2025,
+      2151,
+      2234,
+      2272,
+      2353,
+      2355,
+      2445,
+      2468,
+      2489,
+      2490,
+      2618,
+      2754,
+      2889,
+      2976,
+      3071,
+      3268,
+      3322,
+      3341,
+      3344,
+      3390,
+      3550,
+      3859,
+      3960,
+      4048,
+      4178,
+      4408,
+      4519,
+      4614,
+      4777,
+      4794,
+      4828,
+      4954,
+      5058,
+      5252,
+      5482,
+      5883,
+      6172,
+      6386,
+      6561,
+      6591,
+      6616,
+      6889,
+      6926,
+      6964,
+      7139,
+      7189,
+      7195,
+      7384,
+      7423,
+      7449,
+      7531,
+      7617,
+      7674,
+      7692,
+      7730,
+      7748,
+      7863,
+      7906,
+      8047,
+      8251,
+      8253,
+      8256,
+      8417,
+      8475,
+      8490,
+      8612,
+      8806,
+      9047,
+      9123,
+      9162,
+      9341,
+      9585,
+      9700,
+      9713,
+      9871,
+      9910
+    ],
+    "confusion_matrix": [
+      [
+        983,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1119,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        981,
+        2,
+        1,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1012,
+        0,
+        0,
+        0,
+        4,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        969,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        886,
+        3,
+        0,
+        7,
+        5
+      ],
+      [
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
+        978,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1034,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        962,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        3,
+        8,
+        973
+      ]
+    ],
+    "per_class": [
+      {
+        "digit": 0,
+        "samples": 987,
+        "errors": 4,
+        "recall": 0.9959473150962512
+      },
+      {
+        "digit": 1,
+        "samples": 1124,
+        "errors": 5,
+        "recall": 0.9955516014234875
+      },
+      {
+        "digit": 2,
+        "samples": 993,
+        "errors": 12,
+        "recall": 0.9879154078549849
+      },
+      {
+        "digit": 3,
+        "samples": 1022,
+        "errors": 10,
+        "recall": 0.9902152641878669
+      },
+      {
+        "digit": 4,
+        "samples": 974,
+        "errors": 5,
+        "recall": 0.9948665297741273
+      },
+      {
+        "digit": 5,
+        "samples": 903,
+        "errors": 17,
+        "recall": 0.9811738648947951
+      },
+      {
+        "digit": 6,
+        "samples": 986,
+        "errors": 8,
+        "recall": 0.9918864097363083
+      },
+      {
+        "digit": 7,
+        "samples": 1044,
+        "errors": 10,
+        "recall": 0.9904214559386973
+      },
+      {
+        "digit": 8,
+        "samples": 975,
+        "errors": 13,
+        "recall": 0.9866666666666667
+      },
+      {
+        "digit": 9,
+        "samples": 992,
+        "errors": 19,
+        "recall": 0.9808467741935484
+      }
+    ],
+    "confused_pairs": [
+      {
+        "true": 9,
+        "predicted": 8,
+        "count": 8
+      },
+      {
+        "true": 5,
+        "predicted": 8,
+        "count": 7
+      },
+      {
+        "true": 5,
+        "predicted": 9,
+        "count": 5
+      },
+      {
+        "true": 9,
+        "predicted": 4,
+        "count": 5
+      },
+      {
+        "true": 3,
+        "predicted": 7,
+        "count": 4
+      },
+      {
+        "true": 2,
+        "predicted": 1,
+        "count": 3
+      },
+      {
+        "true": 2,
+        "predicted": 7,
+        "count": 3
+      },
+      {
+        "true": 2,
+        "predicted": 8,
+        "count": 3
+      },
+      {
+        "true": 3,
+        "predicted": 8,
+        "count": 3
+      },
+      {
+        "true": 4,
+        "predicted": 9,
+        "count": 3
+      },
+      {
+        "true": 5,
+        "predicted": 6,
+        "count": 3
+      },
+      {
+        "true": 6,
+        "predicted": 0,
+        "count": 3
+      },
+      {
+        "true": 6,
+        "predicted": 8,
+        "count": 3
+      },
+      {
+        "true": 7,
+        "predicted": 1,
+        "count": 3
+      },
+      {
+        "true": 9,
+        "predicted": 7,
+        "count": 3
+      },
+      {
+        "true": 1,
+        "predicted": 2,
+        "count": 2
+      },
+      {
+        "true": 2,
+        "predicted": 3,
+        "count": 2
+      },
+      {
+        "true": 7,
+        "predicted": 2,
+        "count": 2
+      },
+      {
+        "true": 7,
+        "predicted": 4,
+        "count": 2
+      },
+      {
+        "true": 7,
+        "predicted": 8,
+        "count": 2
+      },
+      {
+        "true": 8,
+        "predicted": 1,
+        "count": 2
+      },
+      {
+        "true": 8,
+        "predicted": 2,
+        "count": 2
+      },
+      {
+        "true": 8,
+        "predicted": 4,
+        "count": 2
+      },
+      {
+        "true": 8,
+        "predicted": 5,
+        "count": 2
+      },
+      {
+        "true": 8,
+        "predicted": 9,
+        "count": 2
+      },
+      {
+        "true": 9,
+        "predicted": 0,
+        "count": 2
+      },
+      {
+        "true": 0,
+        "predicted": 1,
+        "count": 1
+      },
+      {
+        "true": 0,
+        "predicted": 2,
+        "count": 1
+      },
+      {
+        "true": 0,
+        "predicted": 8,
+        "count": 1
+      },
+      {
+        "true": 0,
+        "predicted": 9,
+        "count": 1
+      },
+      {
+        "true": 1,
+        "predicted": 3,
+        "count": 1
+      },
+      {
+        "true": 1,
+        "predicted": 4,
+        "count": 1
+      },
+      {
+        "true": 1,
+        "predicted": 7,
+        "count": 1
+      },
+      {
+        "true": 2,
+        "predicted": 4,
+        "count": 1
+      },
+      {
+        "true": 3,
+        "predicted": 0,
+        "count": 1
+      },
+      {
+        "true": 3,
+        "predicted": 2,
+        "count": 1
+      },
+      {
+        "true": 3,
+        "predicted": 9,
+        "count": 1
+      },
+      {
+        "true": 4,
+        "predicted": 0,
+        "count": 1
+      },
+      {
+        "true": 4,
+        "predicted": 7,
+        "count": 1
+      },
+      {
+        "true": 5,
+        "predicted": 1,
+        "count": 1
+      },
+      {
+        "true": 5,
+        "predicted": 3,
+        "count": 1
+      },
+      {
+        "true": 6,
+        "predicted": 1,
+        "count": 1
+      },
+      {
+        "true": 6,
+        "predicted": 4,
+        "count": 1
+      },
+      {
+        "true": 7,
+        "predicted": 9,
+        "count": 1
+      },
+      {
+        "true": 8,
+        "predicted": 0,
+        "count": 1
+      },
+      {
+        "true": 8,
+        "predicted": 3,
+        "count": 1
+      },
+      {
+        "true": 8,
+        "predicted": 6,
+        "count": 1
+      },
+      {
+        "true": 9,
+        "predicted": 5,
+        "count": 1
+      }
+    ]
+  },
+  "serialization_verified": true,
+  "cpu_loading_verified": true,
+  "finished_utc": "2026-11-22T20:51:57.326505+00:00"
+}

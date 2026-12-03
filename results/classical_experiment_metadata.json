@@ -1,0 +1,63 @@
+{
+  "started_utc": "2026-11-22T16:26:32.688690+00:00",
+  "split": {
+    "source": "torchvision.datasets.MNIST (official MNIST)",
+    "official_train_samples": 60000,
+    "training_pool_samples": 50000,
+    "validation_samples": 10000,
+    "official_test_samples": 10000,
+    "test_evaluated": false,
+    "stratified": true,
+    "seed": 42,
+    "selected_training_samples": 50000,
+    "training_indices_sha256": "285f9e8cae7b05b8d6d09cd87d4b73e74162d6433f6cf90bb0d052ea5d21a713",
+    "validation_indices_sha256": "f0db375ee05699147a353959b7f03045cc5b781f92bfecf7f13aca0daffe07b8",
+    "official_training_images_sha256": "14ed7f452426cfb722e858116eeee39a595497f76b052ce53ef5092af9d6dd99",
+    "official_training_labels_sha256": "0bf0f72e0f3cbc253993ba0a8270bfebaae403a75ccec6510e175a65a657da38"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "executable": "/home/dh/dev/mnist-vg/.venv/bin/python",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "logical_cpu_count": 16,
+    "available_memory_bytes_at_start": 46224023552,
+    "total_memory_bytes": 50514259968,
+    "cpu_workers": 8,
+    "blas_openmp_threads": 4,
+    "versions": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "joblib": "1.6.0"
+    },
+    "command": [
+      "/home/dh/dev/mnist-vg/.venv/bin/python",
+      "-m",
+      "mnist_vg.train_classical",
+      "--models",
+      "all",
+      "--seed",
+      "42"
+    ],
+    "timing": "perf_counter, CPU wall time; one fit and one batched validation pass",
+    "memory": "Linux ru_maxrss: cumulative process peak RSS, not isolated model memory",
+    "cpu_model": "Intel(R) Core(TM) i9-14900K"
+  },
+  "preprocessing": {
+    "input": "integer raw MNIST pixels, (N,28,28) or single (28,28), range 0–255",
+    "output": "C-order flattened (N,784), float32, divided by 255",
+    "learned_scaler": null
+  },
+  "fast": false,
+  "selection_metric": "validation f1_macro",
+  "status": "complete",
+  "selected_models": [
+    "logistic_regression",
+    "random_forest",
+    "svm_rbf"
+  ],
+  "finished_utc": "2026-11-22T16:28:44.720946+00:00"
+}

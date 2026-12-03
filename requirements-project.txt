@@ -1,0 +1,21 @@
+# Direkta projekt- och utvecklingsberoenden; bevara befintliga paketversioner.
+# Installera först torch/torchvision från det officiella cu128-hjularkivet; se docs/reproduktion.md.
+-c requirements.txt
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+joblib
+Pillow
+streamlit
+torch
+torchvision
+psutil
+threadpoolctl
+pytest
+ruff
+nbformat
+nbclient
+ipykernel
+jupyterlab
